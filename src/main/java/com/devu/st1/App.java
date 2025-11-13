@@ -13,7 +13,7 @@ public class App {
     private static final String RESET = "\u001B[0m";
 
     public static void main(String[] args) throws InterruptedException {
-        String text = "A  S  H  W  I  N";
+        String text = "A S H W I N";
 
         for (int size = 1; size <= 10; size++) {
             // Clear screen (ANSI escape)
